@@ -1,0 +1,39 @@
+{
+  "name": "EasyLED",
+  "identifier": "com.easyled.source",
+  "sourceURL": "https://raw.githubusercontent.com/edvard5/EasyLED-releases/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/edvard5/EasyLED-releases/main/icon.png",
+  "tintColor": "#FF6E00",
+  "news": [],
+  "apps": [
+    {
+      "bundleIdentifier": "com.easyled.easyledApp",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-01",
+          "localizedDescription": "First Bluetooth release.",
+          "downloadURL": "https://github.com/edvard5/EasyLED-releases/releases/download/v2.0.0-build2/EasyLED.ipa",
+          "size": 7516985,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "EasyLED",
+      "developerName": "EasyLED",
+      "subtitle": "Bluetooth LED controller",
+      "localizedDescription": "Control your EasyLED vehicle LED controller over Bluetooth: indicators, interior and underglow effects, presets, custom inputs, the pixel animator and firmware updates. Default controller PIN: 123456.",
+      "iconURL": "https://raw.githubusercontent.com/edvard5/EasyLED-releases/main/icon.png",
+      "tintColor": "#FF6E00",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "EasyLED uses Bluetooth to control your LED controller.",
+          "NSBluetoothPeripheralUsageDescription": "EasyLED uses Bluetooth to control your LED controller."
+        }
+      }
+    }
+  ]
+}
