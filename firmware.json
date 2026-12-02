@@ -1,17 +1,17 @@
 {
-  "version": "2.1.2-ble",
+  "version": "2.2.0-ble",
   "date": "2026-12-02",
-  "notes": "Fixes a crash with a saved animation as indicator effect in show mode.",
+  "notes": "Saved animations can be the underglow or interior effect; animations always blend smoothly between frames; fixes saved animations opening with empty frames.",
   "builds": {
     "esp32": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.1.2-ble/easyled-esp32.bin",
-      "size": 758576,
-      "md5": "7b942d9326b81e9f59f24b4ce2a54859"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.0-ble/easyled-esp32.bin",
+      "size": 759680,
+      "md5": "f8e063477fef30dad01173239adf4863"
     },
     "esp32s3": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.1.2-ble/easyled-esp32s3.bin",
-      "size": 642656,
-      "md5": "ff6427cd7a01c0c91483ca7d9ba3f8d1"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.0-ble/easyled-esp32s3.bin",
+      "size": 643712,
+      "md5": "fd89318d2b13072b24230feb5a4fb4dd"
     }
   }
 }
