@@ -1,17 +1,17 @@
 {
-  "version": "2.2.0-ble",
+  "version": "2.2.1-ble",
   "date": "2026-12-02",
-  "notes": "Saved animations can be the underglow or interior effect; animations always blend smoothly between frames; fixes saved animations opening with empty frames.",
+  "notes": "Turning a strip on while an animation plays no longer flashes the strip's own colour.",
   "builds": {
     "esp32": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.0-ble/easyled-esp32.bin",
-      "size": 759680,
-      "md5": "f8e063477fef30dad01173239adf4863"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.1-ble/easyled-esp32.bin",
+      "size": 759744,
+      "md5": "aadbc7321176a054fe49ad2fef236c99"
     },
     "esp32s3": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.0-ble/easyled-esp32s3.bin",
-      "size": 643712,
-      "md5": "fd89318d2b13072b24230feb5a4fb4dd"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.1-ble/easyled-esp32s3.bin",
+      "size": 643776,
+      "md5": "b76e65e9202901ce880e67396b374280"
     }
   }
 }
