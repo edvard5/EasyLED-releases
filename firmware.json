@@ -1,17 +1,17 @@
 {
-  "version": "2.2.1-ble",
-  "date": "2026-12-02",
-  "notes": "Turning a strip on while an animation plays no longer flashes the strip's own colour.",
+  "version": "2.2.2-ble",
+  "date": "2026-12-03",
+  "notes": "Animator Play on the indicators keeps your frames instead of showing the set effect. New: light a single zone from Strip layouts.",
   "builds": {
     "esp32": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.1-ble/easyled-esp32.bin",
-      "size": 759744,
-      "md5": "aadbc7321176a054fe49ad2fef236c99"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.2-ble/easyled-esp32.bin",
+      "size": 761168,
+      "md5": "e5ed751848932243604299463619e38e"
     },
     "esp32s3": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.1-ble/easyled-esp32s3.bin",
-      "size": 643776,
-      "md5": "b76e65e9202901ce880e67396b374280"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.2-ble/easyled-esp32s3.bin",
+      "size": 645120,
+      "md5": "92034e286d469553b259e2d5b1bb92ff"
     }
   }
 }
