@@ -1,17 +1,17 @@
 {
-  "version": "2.3.0-ble",
+  "version": "2.3.2-ble",
   "date": "2026-12-08",
-  "notes": "Choose what is on the indicator outputs (app 3.1: Setup → Indicator outputs): the EasyLED lens, your own LED grid, an LED strip, or nothing.",
+  "notes": "Indicator LEDs are switched off completely when nothing is lit. 0 % brightness is off instead of full brightness. Choose what is on the indicator outputs (app 3.1: Setup → Indicator outputs).",
   "builds": {
     "esp32": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.0-ble/easyled-esp32.bin",
-      "size": 763968,
-      "md5": "43acec948fca8c5df88b29ae73504b7c"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.2-ble/easyled-esp32.bin",
+      "size": 764416,
+      "md5": "501fda699ddd25f877269ac11b34985a"
     },
     "esp32s3": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.0-ble/easyled-esp32s3.bin",
-      "size": 647904,
-      "md5": "4b96d2fba31fe4c47e37220d0b5b63ef"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.2-ble/easyled-esp32s3.bin",
+      "size": 648336,
+      "md5": "9e2a92a5bf0095b92d3aed844865e807"
     }
   }
 }
