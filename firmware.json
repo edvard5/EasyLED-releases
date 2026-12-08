@@ -1,17 +1,17 @@
 {
-  "version": "2.2.2-ble",
-  "date": "2026-12-03",
-  "notes": "Animator Play on the indicators keeps your frames instead of showing the set effect. New: light a single zone from Strip layouts.",
+  "version": "2.3.0-ble",
+  "date": "2026-12-08",
+  "notes": "Choose what is on the indicator outputs (app 3.1: Setup → Indicator outputs): the EasyLED lens, your own LED grid, an LED strip, or nothing.",
   "builds": {
     "esp32": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.2-ble/easyled-esp32.bin",
-      "size": 761168,
-      "md5": "e5ed751848932243604299463619e38e"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.0-ble/easyled-esp32.bin",
+      "size": 763968,
+      "md5": "43acec948fca8c5df88b29ae73504b7c"
     },
     "esp32s3": {
-      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.2.2-ble/easyled-esp32s3.bin",
-      "size": 645120,
-      "md5": "92034e286d469553b259e2d5b1bb92ff"
+      "url": "https://github.com/edvard5/EasyLED-releases/releases/download/fw-2.3.0-ble/easyled-esp32s3.bin",
+      "size": 647904,
+      "md5": "4b96d2fba31fe4c47e37220d0b5b63ef"
     }
   }
 }
